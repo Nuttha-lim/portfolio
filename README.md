@@ -1,4 +1,4 @@
-# Nuttha Limkhhunthammo
+# Nuttha Limkhunthammo
 
 **Computer Engineering student at Mahidol University · Java development, UI design and game testing**
 
