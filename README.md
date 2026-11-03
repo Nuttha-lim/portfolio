@@ -18,14 +18,17 @@ I designed the game interface and implemented four-direction character movement,
 
 I used AI assistance to build a task management application with Flutter/Dart, FastAPI, PostgreSQL and Docker. The project helped me understand how the frontend, API and database connect.
 
-The [web repository](https://github.com/whyohkay/stm-web) contains the compiled Flutter build for GitHub Pages.
+The [source repository](https://github.com/Nuttha-lim/smart-task-manager) includes the Flutter interface, FastAPI backend, database migrations and tests. The [web repository](https://github.com/whyohkay/stm-web) contains the compiled build for GitHub Pages.
 
-## Other academic projects
+## Carbon Credit Trading System
 
-| Project | Language | My contribution |
-| --- | --- | --- |
-| Carbon Credit Trading System | C | Developed registration, login and project management using structs, dynamic memory and file storage |
-| Co-Fastwork | C++ | Contributed to an academic job-matching project |
+I developed registration, login and project-management functions in C using structs, dynamic memory allocation and file handling. Users can create, search and edit project listings, with records saved to local text files.
+
+[Source code and run instructions](https://github.com/Nuttha-lim/carbon-credit-system)
+
+## Co-Fastwork
+
+I contributed to an academic job-matching project written in C++.
 
 ## Game testing
 
