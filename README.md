@@ -4,7 +4,7 @@
 
 I build Java interfaces and test how applications handle user actions, from player movement in a Swing game to saving tasks through a REST API. Each project below identifies my contribution and links to the code or test records.
 
-[GitHub profile](https://github.com/Nuttha-lim) · [Java project](#co-valley) · [Application project](#smart-task-manager) · [Carbon credit system](#carbon-credit-trading-system) · [Game testing](#game-testing)
+[GitHub profile](https://github.com/Nuttha-lim) · [LinkedIn](https://www.linkedin.com/in/nuttha-limkhunthammo-9b3490407/) · [Java project](#co-valley) · [Application project](#smart-task-manager) · [Carbon credit system](#carbon-credit-trading-system) · [Game testing](#game-testing)
 
 ## Skills and evidence
 
@@ -13,9 +13,9 @@ I build Java interfaces and test how applications handle user actions, from play
 | Java development | [Player state and movement](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/world/Player.java), [directional character rendering](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/PlayerLabel.java) |
 | UI implementation | [CO Valley Swing scenes and menus](https://github.com/Nuttha-lim/co-valley/tree/main/src/main/java/Project3_6713120/ui) |
 | API and database testing | [Postman collection and SQL verification](checks/README.md) for task creation with FastAPI and SQLite |
-| Software testing | [Game-testing experience](#game-testing), [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), [Smart Task Manager test results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) |
+| Software testing | [Game-testing experience](#game-testing), [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), Smart Task Manager test results ([summary below](#smart-task-manager)) |
 | C programming | [Account and project-listing implementation](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) |
-| Frontend and API integration | [Flutter application and FastAPI backend](https://github.com/Nuttha-lim/smart-task-manager) (built with AI assistance) |
+| Frontend and API integration | Flutter application and FastAPI backend, shown in the [live web demo](https://nuttha-lim.github.io/stm-web/) (source code is private; built with AI assistance) |
 
 ## CO Valley
 
@@ -55,18 +55,19 @@ A task planner that schedules work around available time and daily energy. It su
 
 ### My role
 
-I built this application with AI assistance. My focus was on how Flutter screens connect to API endpoints and how the backend stores and retrieves data. The repository includes frontend code, backend services, database migrations and automated tests.
+I built this application with AI assistance. My focus was on how Flutter screens connect to API endpoints and how the backend stores and retrieves data. The source code is in a private repository. It includes frontend code, backend services, database migrations and automated tests. You can open the [live web demo](https://nuttha-lim.github.io/stm-web/), which shows the sign-in page first.
 
 ### Validation and scope
 
-The recorded Windows run reports **272 backend tests passed, 11 Flutter tests passed and a successful release web build**.
+<!-- TODO before push: confirm these counts against the latest QA report. Flutter 37 comes from branch ui/retro-window-balance, which is not yet on main. Backend 272 comes from main. -->
+The recorded Windows run reports **272 backend tests passed, 37 Flutter tests passed and a successful release web build**.
 
 - Backend tests use in-memory SQLite and mocked AI responses.
 - Live AI responses, PostgreSQL integration and push delivery require separate integration checks.
 
 A separate [local API check](checks/README.md) verified that the task returned by `POST /tasks` matched the row stored in SQLite. This check used the local STM development copy and a simulated signed-in user.
 
-[Source and setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/Nuttha-lim/stm-web)
+[Live web demo](https://nuttha-lim.github.io/stm-web/) (sign-in required) · [Web build repository](https://github.com/Nuttha-lim/stm-web) · Source code is private
 
 ## Carbon Credit Trading System
 
@@ -99,3 +100,7 @@ The [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/
 ## Additional coursework
 
 **Co-Fastwork · C++:** contributed to an academic job-matching project.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/nuttha-limkhunthammo-9b3490407/) · [GitHub](https://github.com/Nuttha-lim)
