@@ -59,14 +59,14 @@ I built this application with AI assistance. My focus was on how Flutter screens
 
 ### Validation and scope
 
-The recorded Windows run reports **268 backend tests passed, 7 Flutter tests passed and a successful release web build**.
+The recorded Windows run reports **272 backend tests passed, 11 Flutter tests passed and a successful release web build**.
 
 - Backend tests use in-memory SQLite and mocked AI responses.
 - Live AI responses, PostgreSQL integration and push delivery require separate integration checks.
 
 A separate [local API check](checks/README.md) verified that the task returned by `POST /tasks` matched the row stored in SQLite. This check used the local STM development copy and a simulated signed-in user.
 
-[Source and setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/whyohkay/stm-web)
+[Source and setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/Nuttha-lim/stm-web)
 
 ## Carbon Credit Trading System
 
