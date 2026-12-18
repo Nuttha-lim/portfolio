@@ -1,26 +1,27 @@
 # Nuttha Limkhunthammo
 
-**Computer Engineering student at Mahidol University · Java development, UI design and game testing**
+**Computer Engineering student, Mahidol University**
 
-My work combines interface implementation with attention to how people use software. This portfolio separates my contributions from team features and links to code, run instructions and validation records.
+I build Java interfaces and test how applications handle user actions, from player movement in a Swing game to saving tasks through a REST API. Each project below identifies my contribution and links to the code or test records.
 
-[GitHub profile](https://github.com/Nuttha-lim) · [Java project](#co-valley) · [Application project](#smart-task-manager) · [Game testing](#game-testing)
+[GitHub profile](https://github.com/Nuttha-lim) · [Java project](#co-valley) · [Application project](#smart-task-manager) · [Carbon credit system](#carbon-credit-trading-system) · [Game testing](#game-testing)
 
-## Find relevant work
+## Skills and evidence
 
 | Area | Evidence |
 | --- | --- |
 | Java development | [Player state and movement](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/world/Player.java), [directional character rendering](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/PlayerLabel.java) |
-| UI implementation | CO Valley's [Swing scenes and menus](https://github.com/Nuttha-lim/co-valley/tree/main/src/main/java/Project3_6713120/ui) |
-| Software testing | Game-testing experience below, [public gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), [application test results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) |
-| C fundamentals | [Account and project-listing implementation](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) |
-| Frontend–API integration | AI-assisted [Flutter application and FastAPI backend](https://github.com/Nuttha-lim/smart-task-manager) |
+| UI implementation | [CO Valley Swing scenes and menus](https://github.com/Nuttha-lim/co-valley/tree/main/src/main/java/Project3_6713120/ui) |
+| API and database testing | [Postman collection and SQL verification](checks/README.md) for task creation with FastAPI and SQLite |
+| Software testing | [Game-testing experience](#game-testing), [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), [Smart Task Manager test results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) |
+| C programming | [Account and project-listing implementation](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) |
+| Frontend and API integration | [Flutter application and FastAPI backend](https://github.com/Nuttha-lim/smart-task-manager) (built with AI assistance) |
 
 ## CO Valley
 
 **Java 21 · Java Swing · Five-person academic team**
 
-A desktop farming simulation with connected maps, crops, inventory, a shop and local saves.
+A desktop farming simulation with connected maps, crops, inventory, a shop and local save files.
 
 ![CO Valley main menu captured from the running Windows application](https://raw.githubusercontent.com/Nuttha-lim/co-valley/main/docs/screenshots/main-menu.png)
 
@@ -31,58 +32,69 @@ A desktop farming simulation with connected maps, crops, inventory, a shop and l
 - Implemented fence collision and map transitions.
 - Carried out gameplay testing.
 
-### Code to review
+### Key source files
 
-| Feature | Relevant source |
+| Feature | Source |
 | --- | --- |
 | Movement, direction and player state | [world/Player.java](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/world/Player.java) |
 | Sprite composition and directional animation | [ui/PlayerLabel.java](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/PlayerLabel.java) |
 | Map boundaries and transitions | [ui/PlayableScene.java](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/PlayableScene.java), [ui/TransitionObject.java](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/TransitionObject.java) |
 | Scene coordination and keyboard input | [GameManager.java](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/GameManager.java) |
 
-These files belong to the shared team codebase. The contribution list above describes my role; other game systems were developed as part of the team.
+These files belong to the shared team codebase. Other game systems were developed by the team.
 
-**Validation:** all 49 Java files compiled with JDK 21, and startup to the main menu was checked on Windows. The public gameplay checklist contains 12 planned scenarios; their execution results are pending.
+**Validation:** all 49 Java files compiled with JDK 21, and startup to the main menu was verified on Windows. The gameplay checklist defines 12 scenarios; execution results are pending.
 
 [Run locally](https://github.com/Nuttha-lim/co-valley#run-locally) · [Architecture](https://github.com/Nuttha-lim/co-valley/blob/main/docs/ARCHITECTURE.md) · [Build records](https://github.com/Nuttha-lim/co-valley/blob/main/docs/VALIDATION.md) · [Gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md) · [Team credits](https://github.com/Nuttha-lim/co-valley/blob/main/CREDITS.md)
 
 ## Smart Task Manager
 
-**Flutter/Dart · Python/FastAPI · PostgreSQL · Docker · AI-assisted project**
+**Flutter/Dart · Python/FastAPI · PostgreSQL · Docker**
 
-An application for organizing tasks around available time and daily energy. It includes task entry, energy check-ins, daily planning and calendar tools.
+A task planner that schedules work around available time and daily energy. It supports task entry, energy check-ins, daily planning and calendar views.
 
-### My work and learning
+### My role
 
-I built this application with AI assistance. I used the project to understand how Flutter screens connect to API endpoints and how the backend stores and retrieves data. The repository includes frontend code, backend services, database migrations and tests.
+I built this application with AI assistance. My focus was on how Flutter screens connect to API endpoints and how the backend stores and retrieves data. The repository includes frontend code, backend services, database migrations and automated tests.
 
 ### Validation and scope
 
-The recorded Windows run reports **268 backend tests passed, 7 Flutter tests passed and a successful release web build**. Backend tests use in-memory SQLite and mocked AI responses. Live AI responses, PostgreSQL integration and push delivery need separate integration checks.
+The recorded Windows run reports **268 backend tests passed, 7 Flutter tests passed and a successful release web build**.
 
-[Source & setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/whyohkay/stm-web)
+- Backend tests use in-memory SQLite and mocked AI responses.
+- Live AI responses, PostgreSQL integration and push delivery require separate integration checks.
+
+A separate [local API check](checks/README.md) verified that the task returned by `POST /tasks` matched the row stored in SQLite. This check used the local STM development copy and a simulated signed-in user.
+
+[Source and setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/whyohkay/stm-web)
 
 ## Carbon Credit Trading System
 
 **C · Structs · Dynamic memory allocation · File I/O**
 
-An academic console application for account registration and carbon-credit project listings.
+A console application for account registration and carbon-credit project listings, built for a university programming course.
 
-I developed registration, login and project-management functions. Users can add, search and edit project listings, with records saved to local text files. Arrays grow with `realloc`.
+### My contribution
 
-**Validation:** the repository records compilation and sample-data checks for registration, login, listing creation, search, editing and reloading. This is an academic prototype with plain-text passwords; the README documents that limitation.
+I developed the registration, login and project-management functions. Users can add, search and edit project listings, and records are saved to local text files. Arrays grow with `realloc`.
 
-[Source code](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) · [Run instructions & checks](https://github.com/Nuttha-lim/carbon-credit-system)
+### Validation
+
+The repository records compilation and sample-data checks for registration, login, listing creation, search, editing and reloading.
+
+**Known limitation:** this is an academic prototype, and passwords are stored in plain text. The repository documents this limitation.
+
+[Source code](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) · [Run instructions and checks](https://github.com/Nuttha-lim/carbon-credit-system)
 
 ## Game testing
 
 **Cat vs Cucumber · View Passion**
 
-- Tested the game level by level.
-- Documented bugs in Google Sheets with screenshots or video.
-- Provided feedback on level difficulty, game balance and usability.
+- Tested each level and documented findings, with screenshots or video.
+- Logged bugs in Google Sheets.
+- Gave feedback on level difficulty, game balance and usability.
 
-The [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md) is a public example of structured test scenarios. It is separate from the Cat vs Cucumber work and does not publish that game's internal bug records.
+The [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md) is a public example of structured test scenarios. It is separate from the Cat vs Cucumber work, and I do not publish that game's internal bug records.
 
 ## Additional coursework
 
