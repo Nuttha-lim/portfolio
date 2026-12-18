@@ -13,9 +13,9 @@ I build Java interfaces and test how applications handle user actions, from play
 | Java development | [Player state and movement](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/world/Player.java), [directional character rendering](https://github.com/Nuttha-lim/co-valley/blob/main/src/main/java/Project3_6713120/ui/PlayerLabel.java) |
 | UI implementation | [CO Valley Swing scenes and menus](https://github.com/Nuttha-lim/co-valley/tree/main/src/main/java/Project3_6713120/ui) |
 | API and database testing | [Postman collection and SQL verification](checks/README.md) for task creation with FastAPI and SQLite |
-| Software testing | [Game-testing experience](#game-testing), [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), [Smart Task Manager automated tests](https://github.com/whyohkay/stm/tree/main/smart-task-manager/tests) |
+| Software testing | [Game-testing experience](#game-testing), [CO Valley gameplay checklist](https://github.com/Nuttha-lim/co-valley/blob/main/docs/PLAYTEST_CHECKLIST.md), [Smart Task Manager test results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) |
 | C programming | [Account and project-listing implementation](https://github.com/Nuttha-lim/carbon-credit-system/blob/main/login.c) |
-| Frontend and API integration | [Flutter application and FastAPI backend](https://github.com/whyohkay/stm) (built with AI assistance) |
+| Frontend and API integration | [Flutter application and FastAPI backend](https://github.com/Nuttha-lim/smart-task-manager) (built with AI assistance) |
 
 ## CO Valley
 
@@ -59,14 +59,14 @@ I built this application with AI assistance. My focus was on how Flutter screens
 
 ### Validation and scope
 
-The recorded Windows run reports **272 backend tests passed, 11 Flutter tests passed and a successful release web build**.
+The recorded Windows run reports **268 backend tests passed, 7 Flutter tests passed and a successful release web build**.
 
 - Backend tests use in-memory SQLite and mocked AI responses.
 - Live AI responses, PostgreSQL integration and push delivery require separate integration checks.
 
 A separate [local API check](checks/README.md) verified that the task returned by `POST /tasks` matched the row stored in SQLite. This check used the local STM development copy and a simulated signed-in user.
 
-[Source and setup](https://github.com/whyohkay/stm) · [Backend tests](https://github.com/whyohkay/stm/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/whyohkay/stm/tree/main/smart_task_app/test) · [Web build repository](https://github.com/whyohkay/stm-web)
+[Source and setup](https://github.com/Nuttha-lim/smart-task-manager) · [Backend tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart-task-manager/tests) · [Flutter tests](https://github.com/Nuttha-lim/smart-task-manager/tree/main/smart_task_app/test) · [Recorded results](https://github.com/Nuttha-lim/smart-task-manager/blob/main/docs/TEST_RESULTS.md) · [Web build repository](https://github.com/whyohkay/stm-web)
 
 ## Carbon Credit Trading System
 
