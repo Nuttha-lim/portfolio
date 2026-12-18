@@ -59,7 +59,6 @@ I built this application with AI assistance. My focus was on how Flutter screens
 
 ### Validation and scope
 
-<!-- TODO before push: these counts come from branch feat/multi-user-backend at f684970 (not yet on main or pushed). Re-check against the final QA report and the deployed build before push. Main had 272 backend and 11 Flutter tests. -->
 The recorded Windows run reports **461 backend tests passed (1 skipped), 110 Flutter tests passed and a successful release web build**.
 
 - Backend tests use in-memory SQLite and mocked AI responses.
