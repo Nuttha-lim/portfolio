@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "STM task check",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:18768"
+    }
+  ],
+  "item": [
+    {
+      "name": "Create a task",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/tasks?title=Review%20sprint%20notes&description=Check%20action%20items&estimated_time=15&deadline=2027-01-12"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const t = pm.response.json();",
+              "pm.test(\"Task ID\", () => pm.expect(t.id).to.match(/^[0-9a-f-]{36}$/));",
+              "pm.test(\"Saved values\", () => pm.expect(t).to.include({title:\"Review sprint notes\", description:\"Check action items\", estimated_time:15, status:\"TODO\", deadline:\"2027-01-12\"}));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
